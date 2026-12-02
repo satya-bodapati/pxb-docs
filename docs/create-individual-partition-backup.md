@@ -20,7 +20,7 @@ qualified database name and table name, in the form of
 If the partition 0 is not backed up, Percona XtraBackup cannot generate a .cfg file. MySQL 8.0 stores the table metadata in partition 0.
 
 For example, this operation takes a back-up of the partition `p4` from 
-the table `name` located in the database `imdb`. Run the following command as a root user.
+the table `name` located in the database `imdb`. Run *xtrabackup* as the `mysql` operating system user (see [Operating system user for running xtrabackup](backup-os-user.md)).
 
 ```shell
 xtrabackup --tables=^imdb[.]name#p#p4 --backup
