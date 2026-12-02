@@ -9,7 +9,7 @@ replica.
 
 ## 1. Take a backup from any server on the replication environment, source or replica
 
-Run all the commands as root or use the sudo command.
+Run *xtrabackup* as the `mysql` operating system user (see [Operating system user for running xtrabackup](backup-os-user.md)).
 
 The following command takes a backup and saves it in
 the `/data/backups/$TIMESTAMP` folder:

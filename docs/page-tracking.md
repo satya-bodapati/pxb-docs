@@ -10,7 +10,7 @@ on the number of read requests, not on the number of changed pages. For the
 effect of scattered changed pages, see
 [Reduce read requests for scattered changed pages](#reduce-read-requests-for-scattered-changed-pages).
 
-Run the following commands as root or use the `sudo` command.
+Run *xtrabackup* as the `mysql` operating system user (see [Operating system user for running xtrabackup](backup-os-user.md)).
 
 ## Version changes
 
