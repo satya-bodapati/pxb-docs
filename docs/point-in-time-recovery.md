@@ -8,7 +8,7 @@ a point in the past. You need a full datadir as a base, and then you can
 apply a series of operations from the binary log to make the data match what it
 was at the point in time you want.
 
-Run the following commands as root or use the sudo command.
+Run *xtrabackup* as the `mysql` operating system user (see [Operating system user for running xtrabackup](backup-os-user.md)).
 
 ```shell
 xtrabackup --backup --target-dir=/path/to/backup

@@ -19,7 +19,7 @@ There are multiple ways of specifying which part of data is backed up:
 
 * Use the `--databases-file` option to list the databases
 
-The following examples assume a database named `test` that contains tables named `t1` and `t2`. Run all the commands as root or use the sudo command.
+The following examples assume a database named `test` that contains tables named `t1` and `t2`. Run *xtrabackup* as the `mysql` operating system user (see [Operating system user for running xtrabackup](backup-os-user.md)).
 
 === "`–-tables` option"
 

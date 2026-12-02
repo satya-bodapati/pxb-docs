@@ -26,7 +26,7 @@ xtrabackup binary writes a file called `xtrabackup_checkpoints` into
 the backup’s target directory. This file contains a line showing the
 `to_lsn`, which is the database’s LSN at the end of the backup.
 
-Run the following commands as root or use the sudo command.
+Run *xtrabackup* as the `mysql` operating system user (see [Operating system user for running xtrabackup](backup-os-user.md)).
 
 Create the full backup with a following command:
 

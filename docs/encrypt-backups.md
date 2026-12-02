@@ -3,7 +3,7 @@
 Percona XtraBackup supports encrypting and decrypting local and streaming backups with the upstream option, adding another protection layer. The
 encryption is implemented using the `libgcrypt` library from GnuPG.
 
-Run all the commands as root or use the sudo command.
+Run *xtrabackup* as the `mysql` operating system user (see [Operating system user for running xtrabackup](backup-os-user.md)).
 
 ## Create encrypted backups
 
